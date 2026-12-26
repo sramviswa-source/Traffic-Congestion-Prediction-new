@@ -1,0 +1,1001 @@
+Vehicle_Count,Time,Day,Weather,Road_Condition,Road_Type,Congestion_Level
+107,Morning,Monday,Rainy,Poor,Highway,High
+97,Morning,Thursday,Cloudy,Poor,Highway,High
+19,Evening,Tuesday,Sunny,Good,Highway,Low
+111,Evening,Sunday,Cloudy,Poor,Main Road,High
+76,Night,Saturday,Sunny,Average,Highway,Medium
+25,Evening,Monday,Rainy,Average,Street,Low
+107,Evening,Wednesday,Cloudy,Poor,Street,High
+126,Evening,Monday,Sunny,Poor,Main Road,High
+79,Morning,Monday,Cloudy,Good,Highway,Medium
+92,Night,Thursday,Cloudy,Poor,Street,Medium
+121,Afternoon,Tuesday,Cloudy,Good,Main Road,Medium
+104,Morning,Wednesday,Cloudy,Average,Highway,High
+108,Evening,Friday,Sunny,Poor,Street,High
+135,Morning,Friday,Rainy,Good,Street,High
+57,Evening,Sunday,Sunny,Good,Main Road,Medium
+6,Evening,Monday,Sunny,Average,Highway,Low
+92,Morning,Thursday,Sunny,Poor,Highway,High
+42,Night,Thursday,Rainy,Average,Street,Low
+134,Evening,Friday,Cloudy,Good,Street,High
+25,Night,Sunday,Cloudy,Good,Street,Low
+62,Afternoon,Sunday,Cloudy,Poor,Highway,Medium
+26,Evening,Sunday,Rainy,Good,Main Road,Low
+93,Night,Wednesday,Cloudy,Poor,Main Road,Medium
+53,Night,Tuesday,Rainy,Average,Highway,Medium
+63,Afternoon,Wednesday,Cloudy,Poor,Main Road,Medium
+19,Night,Saturday,Cloudy,Poor,Street,Low
+55,Night,Saturday,Sunny,Good,Main Road,Low
+112,Afternoon,Tuesday,Rainy,Good,Main Road,Medium
+59,Evening,Friday,Sunny,Poor,Main Road,Medium
+68,Night,Tuesday,Sunny,Good,Street,Medium
+135,Night,Thursday,Sunny,Good,Highway,High
+55,Night,Saturday,Rainy,Good,Street,Medium
+139,Morning,Monday,Rainy,Poor,Highway,High
+25,Afternoon,Monday,Cloudy,Good,Highway,Low
+77,Morning,Friday,Sunny,Poor,Highway,Medium
+22,Afternoon,Thursday,Cloudy,Good,Main Road,Low
+136,Evening,Wednesday,Sunny,Average,Main Road,High
+93,Evening,Thursday,Rainy,Good,Highway,Medium
+64,Night,Monday,Rainy,Good,Highway,Medium
+18,Afternoon,Monday,Rainy,Poor,Main Road,Low
+13,Evening,Saturday,Sunny,Poor,Street,Low
+94,Afternoon,Thursday,Rainy,Good,Highway,Medium
+57,Evening,Thursday,Sunny,Average,Street,Medium
+134,Morning,Monday,Cloudy,Good,Main Road,High
+88,Evening,Wednesday,Sunny,Good,Highway,Medium
+96,Morning,Friday,Cloudy,Average,Street,Medium
+115,Evening,Sunday,Sunny,Poor,Street,High
+12,Night,Friday,Cloudy,Good,Street,Low
+39,Morning,Thursday,Rainy,Poor,Main Road,Medium
+85,Evening,Friday,Cloudy,Poor,Main Road,Medium
+54,Night,Monday,Rainy,Average,Street,Medium
+108,Morning,Monday,Rainy,Average,Street,High
+136,Night,Thursday,Cloudy,Poor,Main Road,High
+6,Afternoon,Thursday,Sunny,Good,Street,Low
+138,Afternoon,Sunday,Sunny,Poor,Street,High
+58,Morning,Sunday,Sunny,Good,Main Road,Medium
+110,Evening,Saturday,Sunny,Good,Street,High
+8,Morning,Thursday,Sunny,Average,Street,Low
+58,Night,Wednesday,Rainy,Good,Street,Medium
+150,Evening,Friday,Sunny,Good,Main Road,High
+48,Afternoon,Thursday,Rainy,Poor,Street,Medium
+18,Evening,Tuesday,Rainy,Average,Main Road,Low
+99,Afternoon,Saturday,Rainy,Good,Main Road,Medium
+52,Evening,Tuesday,Cloudy,Good,Highway,Medium
+19,Evening,Monday,Cloudy,Average,Highway,Low
+44,Evening,Sunday,Rainy,Poor,Street,Medium
+86,Night,Friday,Cloudy,Average,Main Road,Medium
+115,Night,Thursday,Sunny,Average,Highway,Medium
+57,Morning,Tuesday,Sunny,Good,Street,Medium
+28,Morning,Friday,Rainy,Good,Highway,Low
+128,Afternoon,Monday,Sunny,Poor,Highway,High
+45,Night,Sunday,Rainy,Good,Main Road,Low
+19,Afternoon,Wednesday,Rainy,Good,Main Road,Low
+49,Morning,Saturday,Sunny,Average,Highway,Medium
+69,Afternoon,Friday,Cloudy,Good,Highway,Medium
+93,Morning,Friday,Sunny,Poor,Main Road,High
+75,Night,Wednesday,Sunny,Average,Street,Medium
+13,Evening,Friday,Rainy,Poor,Main Road,Low
+92,Night,Monday,Rainy,Average,Highway,Medium
+133,Afternoon,Monday,Rainy,Good,Street,High
+140,Afternoon,Wednesday,Rainy,Average,Highway,High
+67,Night,Saturday,Cloudy,Average,Street,Medium
+143,Night,Thursday,Cloudy,Good,Highway,High
+85,Morning,Tuesday,Cloudy,Good,Street,Medium
+140,Afternoon,Thursday,Rainy,Poor,Street,High
+37,Afternoon,Friday,Rainy,Poor,Highway,Low
+127,Night,Tuesday,Rainy,Good,Street,High
+9,Evening,Wednesday,Cloudy,Good,Main Road,Low
+45,Afternoon,Wednesday,Rainy,Good,Highway,Low
+32,Evening,Saturday,Sunny,Average,Main Road,Low
+139,Night,Tuesday,Sunny,Average,Highway,High
+76,Night,Monday,Rainy,Average,Street,Medium
+16,Morning,Tuesday,Sunny,Good,Street,Low
+37,Afternoon,Friday,Sunny,Poor,Street,Low
+52,Evening,Monday,Cloudy,Good,Highway,Medium
+66,Morning,Sunday,Rainy,Average,Main Road,Medium
+41,Afternoon,Sunday,Rainy,Average,Main Road,Low
+103,Morning,Sunday,Cloudy,Good,Highway,High
+108,Night,Wednesday,Sunny,Good,Highway,Medium
+39,Afternoon,Tuesday,Sunny,Average,Main Road,Low
+105,Morning,Sunday,Rainy,Average,Main Road,High
+135,Morning,Thursday,Sunny,Average,Main Road,High
+5,Evening,Saturday,Cloudy,Good,Main Road,Low
+9,Morning,Thursday,Cloudy,Average,Highway,Low
+146,Afternoon,Sunday,Rainy,Average,Highway,High
+107,Afternoon,Saturday,Cloudy,Poor,Street,High
+31,Evening,Friday,Cloudy,Good,Main Road,Low
+141,Afternoon,Thursday,Rainy,Poor,Street,High
+19,Night,Tuesday,Cloudy,Poor,Highway,Low
+94,Afternoon,Tuesday,Cloudy,Average,Highway,Medium
+46,Afternoon,Thursday,Cloudy,Good,Street,Low
+128,Morning,Sunday,Sunny,Average,Main Road,High
+67,Morning,Tuesday,Rainy,Good,Main Road,Medium
+100,Afternoon,Friday,Rainy,Poor,Main Road,High
+56,Evening,Monday,Rainy,Good,Main Road,Medium
+100,Morning,Sunday,Sunny,Average,Street,High
+136,Evening,Friday,Sunny,Average,Street,High
+147,Afternoon,Saturday,Rainy,Average,Highway,High
+33,Afternoon,Friday,Sunny,Good,Main Road,Low
+40,Night,Sunday,Rainy,Poor,Main Road,Medium
+17,Morning,Saturday,Sunny,Poor,Main Road,Low
+75,Afternoon,Sunday,Cloudy,Good,Street,Medium
+90,Night,Tuesday,Cloudy,Average,Main Road,Medium
+32,Morning,Monday,Rainy,Poor,Street,Medium
+70,Afternoon,Sunday,Sunny,Average,Main Road,Medium
+49,Afternoon,Sunday,Sunny,Good,Main Road,Low
+66,Morning,Tuesday,Cloudy,Average,Highway,Medium
+138,Morning,Wednesday,Cloudy,Poor,Main Road,High
+32,Morning,Tuesday,Sunny,Poor,Main Road,Medium
+32,Afternoon,Saturday,Sunny,Average,Highway,Low
+112,Afternoon,Tuesday,Sunny,Good,Street,Medium
+48,Night,Tuesday,Sunny,Average,Street,Low
+88,Evening,Monday,Sunny,Good,Main Road,Medium
+34,Morning,Tuesday,Sunny,Average,Street,Low
+79,Afternoon,Sunday,Rainy,Poor,Main Road,Medium
+132,Afternoon,Monday,Sunny,Good,Highway,High
+96,Morning,Thursday,Cloudy,Good,Highway,Medium
+133,Evening,Wednesday,Rainy,Good,Main Road,High
+125,Morning,Monday,Sunny,Poor,Highway,High
+31,Evening,Saturday,Cloudy,Average,Highway,Low
+125,Afternoon,Thursday,Rainy,Poor,Main Road,High
+120,Evening,Monday,Cloudy,Good,Main Road,High
+7,Night,Monday,Sunny,Average,Highway,Low
+107,Afternoon,Wednesday,Sunny,Poor,Street,Medium
+141,Night,Sunday,Sunny,Good,Street,High
+66,Morning,Saturday,Sunny,Good,Main Road,Medium
+55,Morning,Friday,Rainy,Poor,Main Road,Medium
+63,Morning,Friday,Rainy,Poor,Street,Medium
+122,Evening,Monday,Cloudy,Poor,Highway,High
+100,Afternoon,Tuesday,Sunny,Good,Street,Medium
+117,Morning,Saturday,Cloudy,Poor,Street,High
+66,Morning,Thursday,Rainy,Good,Street,Medium
+56,Afternoon,Tuesday,Sunny,Poor,Street,Medium
+16,Morning,Tuesday,Sunny,Good,Main Road,Low
+43,Night,Saturday,Rainy,Good,Main Road,Low
+134,Afternoon,Sunday,Rainy,Average,Highway,High
+135,Afternoon,Monday,Rainy,Poor,Highway,High
+117,Afternoon,Monday,Rainy,Poor,Highway,High
+105,Night,Monday,Rainy,Good,Highway,Medium
+117,Afternoon,Monday,Sunny,Good,Street,Medium
+85,Night,Friday,Rainy,Good,Main Road,Medium
+117,Afternoon,Monday,Sunny,Average,Main Road,Medium
+6,Evening,Friday,Sunny,Average,Highway,Low
+134,Morning,Friday,Rainy,Good,Highway,High
+58,Evening,Sunday,Rainy,Poor,Street,Medium
+91,Morning,Monday,Sunny,Poor,Street,High
+133,Night,Wednesday,Rainy,Average,Highway,High
+130,Evening,Thursday,Rainy,Average,Main Road,High
+134,Afternoon,Tuesday,Rainy,Good,Main Road,High
+57,Morning,Friday,Cloudy,Poor,Main Road,Medium
+72,Morning,Saturday,Sunny,Good,Highway,Medium
+127,Evening,Saturday,Cloudy,Average,Main Road,High
+149,Night,Thursday,Rainy,Poor,Street,High
+42,Evening,Saturday,Cloudy,Poor,Street,Medium
+28,Night,Wednesday,Rainy,Average,Highway,Low
+73,Night,Saturday,Cloudy,Good,Street,Medium
+120,Morning,Tuesday,Rainy,Good,Highway,High
+102,Evening,Tuesday,Cloudy,Poor,Main Road,High
+143,Evening,Friday,Cloudy,Average,Main Road,High
+148,Night,Monday,Cloudy,Poor,Main Road,High
+101,Evening,Sunday,Sunny,Average,Street,High
+128,Afternoon,Wednesday,Cloudy,Good,Highway,High
+74,Afternoon,Friday,Sunny,Average,Main Road,Medium
+97,Evening,Wednesday,Rainy,Good,Highway,High
+7,Evening,Monday,Cloudy,Average,Main Road,Low
+94,Night,Saturday,Rainy,Poor,Street,Medium
+100,Afternoon,Saturday,Rainy,Good,Street,Medium
+56,Afternoon,Sunday,Cloudy,Poor,Highway,Medium
+132,Morning,Monday,Sunny,Poor,Street,High
+43,Night,Friday,Cloudy,Good,Street,Low
+86,Morning,Sunday,Rainy,Good,Highway,Medium
+108,Afternoon,Monday,Rainy,Poor,Main Road,High
+133,Night,Thursday,Cloudy,Poor,Street,High
+15,Evening,Tuesday,Sunny,Poor,Highway,Low
+46,Night,Sunday,Sunny,Poor,Street,Medium
+103,Evening,Sunday,Rainy,Good,Street,High
+11,Evening,Friday,Rainy,Good,Street,Low
+148,Night,Wednesday,Sunny,Poor,Street,High
+94,Evening,Thursday,Cloudy,Average,Highway,Medium
+116,Morning,Friday,Rainy,Average,Highway,High
+64,Afternoon,Monday,Sunny,Good,Highway,Low
+117,Evening,Monday,Rainy,Poor,Street,High
+6,Morning,Monday,Cloudy,Poor,Street,Low
+133,Evening,Monday,Sunny,Good,Street,High
+52,Afternoon,Wednesday,Rainy,Average,Highway,Medium
+144,Morning,Thursday,Cloudy,Average,Street,High
+41,Afternoon,Saturday,Rainy,Average,Main Road,Low
+13,Afternoon,Tuesday,Cloudy,Good,Street,Low
+103,Morning,Wednesday,Cloudy,Average,Main Road,High
+52,Morning,Wednesday,Sunny,Good,Street,Medium
+135,Morning,Saturday,Cloudy,Good,Highway,High
+58,Night,Saturday,Rainy,Poor,Street,Medium
+124,Morning,Tuesday,Cloudy,Average,Main Road,High
+120,Morning,Tuesday,Cloudy,Good,Main Road,High
+79,Morning,Saturday,Sunny,Average,Street,Medium
+117,Morning,Monday,Cloudy,Average,Main Road,High
+108,Evening,Wednesday,Cloudy,Poor,Main Road,High
+88,Night,Friday,Rainy,Average,Highway,Medium
+116,Afternoon,Tuesday,Sunny,Poor,Street,High
+103,Morning,Tuesday,Sunny,Good,Street,Medium
+97,Evening,Saturday,Sunny,Average,Street,High
+150,Evening,Thursday,Cloudy,Good,Main Road,High
+132,Evening,Friday,Sunny,Average,Street,High
+114,Afternoon,Friday,Cloudy,Good,Street,Medium
+86,Morning,Tuesday,Cloudy,Average,Highway,Medium
+58,Night,Monday,Rainy,Average,Highway,Medium
+72,Night,Thursday,Rainy,Average,Highway,Medium
+37,Evening,Friday,Rainy,Average,Main Road,Medium
+146,Afternoon,Tuesday,Rainy,Average,Street,High
+25,Afternoon,Friday,Rainy,Average,Highway,Low
+52,Afternoon,Sunday,Cloudy,Average,Highway,Low
+132,Night,Thursday,Cloudy,Average,Highway,High
+140,Evening,Thursday,Sunny,Average,Street,High
+139,Morning,Sunday,Cloudy,Good,Street,High
+149,Night,Wednesday,Cloudy,Poor,Street,High
+132,Evening,Sunday,Rainy,Average,Main Road,High
+37,Evening,Saturday,Cloudy,Poor,Main Road,Medium
+119,Morning,Saturday,Rainy,Average,Highway,High
+123,Morning,Tuesday,Sunny,Average,Street,High
+26,Morning,Thursday,Sunny,Good,Highway,Low
+42,Afternoon,Wednesday,Cloudy,Good,Street,Low
+113,Morning,Wednesday,Sunny,Poor,Street,High
+55,Evening,Friday,Cloudy,Good,Street,Medium
+12,Morning,Friday,Sunny,Good,Main Road,Low
+31,Evening,Sunday,Rainy,Poor,Main Road,Medium
+31,Night,Wednesday,Rainy,Good,Street,Low
+25,Afternoon,Sunday,Rainy,Average,Highway,Low
+34,Night,Sunday,Rainy,Poor,Street,Low
+101,Night,Friday,Cloudy,Poor,Street,Medium
+32,Evening,Thursday,Sunny,Average,Highway,Low
+115,Night,Sunday,Cloudy,Good,Street,Medium
+65,Evening,Monday,Rainy,Poor,Highway,Medium
+52,Morning,Thursday,Cloudy,Poor,Main Road,Medium
+8,Morning,Wednesday,Sunny,Average,Main Road,Low
+39,Evening,Wednesday,Cloudy,Average,Highway,Medium
+53,Morning,Sunday,Sunny,Good,Main Road,Medium
+21,Afternoon,Thursday,Cloudy,Poor,Main Road,Low
+50,Night,Friday,Sunny,Good,Highway,Low
+121,Afternoon,Friday,Sunny,Good,Main Road,Medium
+10,Night,Saturday,Rainy,Average,Street,Low
+103,Morning,Wednesday,Sunny,Poor,Street,High
+128,Afternoon,Tuesday,Rainy,Poor,Highway,High
+41,Morning,Saturday,Rainy,Poor,Main Road,Medium
+28,Night,Friday,Rainy,Average,Street,Low
+97,Evening,Thursday,Cloudy,Average,Street,Medium
+50,Evening,Friday,Cloudy,Average,Main Road,Medium
+99,Afternoon,Thursday,Cloudy,Average,Main Road,Medium
+103,Morning,Saturday,Cloudy,Average,Street,High
+120,Morning,Wednesday,Sunny,Poor,Street,High
+71,Afternoon,Friday,Sunny,Good,Highway,Medium
+132,Evening,Sunday,Cloudy,Poor,Highway,High
+22,Night,Thursday,Sunny,Good,Street,Low
+29,Afternoon,Wednesday,Sunny,Average,Highway,Low
+58,Night,Tuesday,Rainy,Good,Street,Medium
+62,Evening,Thursday,Rainy,Poor,Street,Medium
+71,Morning,Saturday,Rainy,Poor,Highway,Medium
+108,Evening,Tuesday,Rainy,Good,Highway,High
+28,Afternoon,Tuesday,Sunny,Average,Main Road,Low
+118,Morning,Monday,Cloudy,Average,Main Road,High
+36,Afternoon,Friday,Sunny,Poor,Main Road,Low
+90,Afternoon,Thursday,Sunny,Good,Street,Medium
+131,Evening,Tuesday,Sunny,Average,Highway,High
+134,Afternoon,Monday,Rainy,Average,Street,High
+21,Evening,Saturday,Rainy,Poor,Highway,Medium
+108,Morning,Wednesday,Rainy,Average,Street,High
+141,Evening,Sunday,Cloudy,Good,Main Road,High
+47,Morning,Sunday,Sunny,Poor,Main Road,Medium
+43,Evening,Thursday,Cloudy,Poor,Main Road,Medium
+30,Night,Tuesday,Rainy,Good,Street,Low
+103,Night,Sunday,Cloudy,Poor,Highway,Medium
+54,Afternoon,Friday,Sunny,Average,Highway,Low
+17,Evening,Sunday,Sunny,Average,Main Road,Low
+64,Evening,Sunday,Rainy,Good,Main Road,Medium
+139,Morning,Sunday,Rainy,Average,Main Road,High
+61,Afternoon,Monday,Cloudy,Good,Main Road,Low
+40,Evening,Tuesday,Rainy,Good,Highway,Medium
+24,Afternoon,Friday,Rainy,Average,Street,Low
+69,Night,Tuesday,Sunny,Good,Street,Medium
+12,Evening,Thursday,Rainy,Average,Street,Low
+148,Evening,Thursday,Rainy,Poor,Street,High
+146,Afternoon,Thursday,Sunny,Poor,Main Road,High
+119,Evening,Saturday,Sunny,Good,Main Road,High
+147,Afternoon,Sunday,Cloudy,Average,Main Road,High
+96,Evening,Saturday,Rainy,Average,Street,High
+102,Morning,Monday,Sunny,Poor,Main Road,High
+70,Afternoon,Thursday,Cloudy,Poor,Main Road,Medium
+36,Evening,Friday,Cloudy,Average,Highway,Low
+90,Night,Tuesday,Rainy,Good,Highway,Medium
+55,Evening,Sunday,Rainy,Poor,Main Road,Medium
+67,Night,Wednesday,Cloudy,Good,Highway,Medium
+129,Night,Friday,Sunny,Good,Highway,High
+62,Morning,Sunday,Cloudy,Poor,Main Road,Medium
+62,Afternoon,Saturday,Rainy,Good,Main Road,Medium
+90,Evening,Saturday,Sunny,Good,Main Road,Medium
+53,Morning,Friday,Sunny,Average,Main Road,Medium
+74,Evening,Saturday,Cloudy,Good,Street,Medium
+19,Night,Thursday,Rainy,Average,Street,Low
+58,Afternoon,Monday,Cloudy,Poor,Main Road,Medium
+105,Evening,Tuesday,Cloudy,Poor,Highway,High
+12,Evening,Monday,Cloudy,Average,Main Road,Low
+57,Night,Sunday,Sunny,Poor,Main Road,Medium
+64,Evening,Tuesday,Sunny,Good,Highway,Medium
+112,Evening,Tuesday,Rainy,Good,Street,High
+9,Night,Monday,Rainy,Good,Main Road,Low
+107,Morning,Friday,Cloudy,Poor,Main Road,High
+10,Night,Tuesday,Cloudy,Good,Street,Low
+113,Morning,Monday,Cloudy,Poor,Street,High
+120,Afternoon,Tuesday,Rainy,Good,Highway,High
+98,Morning,Wednesday,Sunny,Average,Street,High
+51,Morning,Friday,Sunny,Poor,Street,Medium
+103,Afternoon,Thursday,Cloudy,Poor,Street,Medium
+59,Morning,Tuesday,Cloudy,Good,Highway,Medium
+56,Night,Wednesday,Cloudy,Poor,Street,Medium
+148,Morning,Thursday,Cloudy,Poor,Street,High
+17,Afternoon,Thursday,Rainy,Average,Highway,Low
+118,Night,Sunday,Sunny,Average,Street,High
+128,Afternoon,Tuesday,Cloudy,Good,Street,High
+110,Afternoon,Monday,Rainy,Average,Highway,High
+149,Evening,Tuesday,Cloudy,Good,Main Road,High
+124,Evening,Wednesday,Cloudy,Good,Highway,High
+67,Afternoon,Thursday,Sunny,Good,Street,Medium
+23,Afternoon,Tuesday,Cloudy,Poor,Street,Low
+96,Afternoon,Monday,Sunny,Average,Street,Medium
+62,Evening,Sunday,Sunny,Good,Highway,Medium
+94,Evening,Tuesday,Sunny,Average,Street,Medium
+121,Morning,Friday,Rainy,Good,Street,High
+66,Morning,Sunday,Rainy,Average,Highway,Medium
+27,Afternoon,Monday,Sunny,Average,Main Road,Low
+131,Night,Wednesday,Cloudy,Good,Main Road,High
+141,Night,Thursday,Sunny,Poor,Street,High
+144,Evening,Tuesday,Cloudy,Average,Highway,High
+133,Evening,Monday,Sunny,Poor,Street,High
+62,Evening,Sunday,Cloudy,Poor,Highway,Medium
+126,Afternoon,Friday,Rainy,Good,Highway,High
+5,Night,Monday,Cloudy,Good,Main Road,Low
+38,Morning,Saturday,Sunny,Good,Main Road,Low
+100,Afternoon,Friday,Rainy,Average,Highway,Medium
+130,Morning,Sunday,Cloudy,Good,Street,High
+122,Morning,Wednesday,Cloudy,Good,Main Road,High
+52,Afternoon,Thursday,Cloudy,Average,Street,Low
+93,Morning,Sunday,Cloudy,Average,Main Road,High
+121,Night,Wednesday,Cloudy,Good,Main Road,Medium
+133,Morning,Tuesday,Rainy,Good,Street,High
+20,Night,Monday,Rainy,Good,Main Road,Low
+73,Night,Saturday,Rainy,Good,Main Road,Medium
+26,Night,Friday,Rainy,Poor,Street,Low
+97,Evening,Friday,Sunny,Poor,Main Road,High
+80,Morning,Monday,Rainy,Good,Main Road,Medium
+148,Afternoon,Saturday,Cloudy,Poor,Main Road,High
+90,Afternoon,Monday,Cloudy,Average,Street,Medium
+33,Morning,Tuesday,Rainy,Poor,Highway,Medium
+73,Evening,Wednesday,Cloudy,Poor,Street,Medium
+51,Evening,Sunday,Rainy,Good,Highway,Medium
+98,Night,Friday,Cloudy,Poor,Main Road,Medium
+148,Morning,Tuesday,Sunny,Poor,Highway,High
+89,Morning,Wednesday,Sunny,Poor,Street,Medium
+43,Afternoon,Tuesday,Rainy,Poor,Street,Medium
+104,Morning,Saturday,Rainy,Average,Main Road,High
+37,Evening,Friday,Rainy,Good,Highway,Medium
+105,Morning,Sunday,Cloudy,Good,Main Road,High
+27,Afternoon,Monday,Rainy,Average,Main Road,Low
+14,Night,Monday,Sunny,Poor,Street,Low
+73,Afternoon,Wednesday,Cloudy,Average,Highway,Medium
+104,Afternoon,Sunday,Rainy,Poor,Highway,High
+38,Night,Thursday,Cloudy,Average,Highway,Low
+142,Afternoon,Saturday,Cloudy,Good,Highway,High
+100,Afternoon,Wednesday,Rainy,Good,Main Road,Medium
+5,Morning,Thursday,Cloudy,Good,Main Road,Low
+73,Morning,Tuesday,Sunny,Poor,Street,Medium
+8,Night,Saturday,Sunny,Poor,Main Road,Low
+20,Morning,Tuesday,Cloudy,Average,Main Road,Low
+28,Morning,Sunday,Rainy,Average,Street,Medium
+84,Afternoon,Friday,Cloudy,Good,Street,Medium
+6,Evening,Saturday,Sunny,Poor,Street,Low
+132,Morning,Thursday,Cloudy,Average,Main Road,High
+88,Evening,Friday,Cloudy,Poor,Main Road,Medium
+144,Morning,Monday,Sunny,Poor,Street,High
+128,Morning,Thursday,Cloudy,Good,Street,High
+37,Night,Wednesday,Cloudy,Good,Street,Low
+105,Night,Monday,Rainy,Poor,Main Road,High
+16,Night,Monday,Rainy,Poor,Main Road,Low
+71,Evening,Wednesday,Sunny,Poor,Highway,Medium
+69,Afternoon,Saturday,Sunny,Poor,Main Road,Medium
+78,Morning,Monday,Sunny,Good,Main Road,Medium
+47,Morning,Sunday,Rainy,Average,Main Road,Medium
+48,Morning,Thursday,Sunny,Good,Street,Medium
+33,Evening,Friday,Sunny,Average,Main Road,Low
+145,Night,Monday,Sunny,Poor,Street,High
+16,Afternoon,Thursday,Rainy,Average,Highway,Low
+99,Evening,Tuesday,Cloudy,Good,Highway,Medium
+50,Night,Thursday,Sunny,Good,Street,Low
+134,Evening,Friday,Cloudy,Poor,Street,High
+39,Afternoon,Thursday,Sunny,Good,Street,Low
+85,Night,Wednesday,Cloudy,Poor,Main Road,Medium
+94,Evening,Friday,Rainy,Good,Highway,Medium
+12,Afternoon,Saturday,Rainy,Good,Street,Low
+97,Morning,Tuesday,Sunny,Poor,Main Road,High
+94,Afternoon,Wednesday,Cloudy,Average,Highway,Medium
+119,Morning,Saturday,Rainy,Good,Main Road,High
+109,Evening,Thursday,Sunny,Average,Highway,High
+139,Night,Friday,Sunny,Good,Main Road,High
+62,Night,Tuesday,Rainy,Good,Highway,Medium
+118,Evening,Wednesday,Rainy,Good,Highway,High
+79,Night,Saturday,Sunny,Good,Main Road,Medium
+124,Night,Saturday,Cloudy,Average,Street,High
+25,Morning,Tuesday,Cloudy,Average,Highway,Low
+142,Evening,Sunday,Cloudy,Good,Street,High
+105,Afternoon,Thursday,Sunny,Good,Main Road,Medium
+103,Morning,Tuesday,Rainy,Average,Street,High
+40,Evening,Saturday,Sunny,Poor,Street,Medium
+100,Morning,Monday,Rainy,Poor,Street,High
+41,Afternoon,Wednesday,Cloudy,Average,Street,Low
+16,Afternoon,Tuesday,Cloudy,Good,Street,Low
+117,Evening,Sunday,Rainy,Good,Highway,High
+17,Afternoon,Saturday,Rainy,Poor,Highway,Low
+27,Morning,Thursday,Sunny,Poor,Highway,Low
+103,Afternoon,Saturday,Cloudy,Average,Main Road,Medium
+109,Morning,Thursday,Sunny,Poor,Street,High
+34,Morning,Tuesday,Sunny,Average,Highway,Low
+21,Afternoon,Thursday,Sunny,Poor,Main Road,Low
+117,Evening,Friday,Cloudy,Poor,Highway,High
+66,Night,Friday,Sunny,Poor,Highway,Medium
+88,Afternoon,Friday,Sunny,Good,Street,Medium
+116,Morning,Sunday,Sunny,Good,Main Road,High
+90,Morning,Sunday,Sunny,Good,Street,Medium
+145,Afternoon,Monday,Sunny,Poor,Street,High
+23,Evening,Sunday,Sunny,Average,Highway,Low
+104,Evening,Tuesday,Cloudy,Average,Street,High
+144,Morning,Saturday,Sunny,Average,Main Road,High
+80,Morning,Saturday,Rainy,Average,Street,Medium
+13,Evening,Monday,Sunny,Good,Street,Low
+32,Night,Sunday,Sunny,Good,Street,Low
+132,Afternoon,Thursday,Cloudy,Poor,Highway,High
+56,Morning,Monday,Cloudy,Poor,Main Road,Medium
+87,Morning,Thursday,Rainy,Average,Highway,Medium
+115,Evening,Thursday,Rainy,Good,Highway,High
+148,Afternoon,Wednesday,Cloudy,Average,Highway,High
+121,Evening,Saturday,Cloudy,Poor,Highway,High
+73,Afternoon,Friday,Sunny,Poor,Highway,Medium
+103,Afternoon,Sunday,Cloudy,Average,Main Road,Medium
+144,Afternoon,Thursday,Rainy,Poor,Street,High
+29,Morning,Wednesday,Sunny,Average,Highway,Low
+127,Night,Saturday,Rainy,Good,Highway,High
+57,Evening,Friday,Sunny,Average,Main Road,Medium
+148,Night,Thursday,Cloudy,Good,Main Road,High
+61,Evening,Thursday,Rainy,Good,Street,Medium
+43,Afternoon,Monday,Sunny,Poor,Main Road,Low
+113,Morning,Monday,Sunny,Poor,Street,High
+46,Night,Saturday,Cloudy,Poor,Highway,Medium
+146,Morning,Friday,Cloudy,Average,Highway,High
+126,Evening,Thursday,Cloudy,Average,Street,High
+137,Morning,Saturday,Rainy,Poor,Main Road,High
+79,Morning,Saturday,Sunny,Average,Street,Medium
+150,Night,Tuesday,Cloudy,Poor,Main Road,High
+80,Afternoon,Sunday,Rainy,Average,Highway,Medium
+13,Morning,Monday,Rainy,Good,Main Road,Low
+78,Afternoon,Friday,Rainy,Good,Street,Medium
+149,Evening,Thursday,Cloudy,Poor,Street,High
+11,Morning,Saturday,Cloudy,Average,Highway,Low
+145,Night,Thursday,Sunny,Average,Main Road,High
+141,Evening,Tuesday,Sunny,Good,Main Road,High
+31,Evening,Friday,Cloudy,Good,Main Road,Low
+126,Night,Saturday,Rainy,Poor,Highway,High
+9,Morning,Thursday,Rainy,Good,Main Road,Low
+33,Morning,Monday,Rainy,Poor,Street,Medium
+87,Evening,Sunday,Sunny,Good,Main Road,Medium
+140,Morning,Tuesday,Rainy,Good,Highway,High
+113,Afternoon,Friday,Sunny,Average,Main Road,Medium
+69,Night,Tuesday,Sunny,Good,Main Road,Medium
+90,Afternoon,Monday,Rainy,Good,Street,Medium
+149,Morning,Friday,Rainy,Poor,Main Road,High
+75,Evening,Tuesday,Cloudy,Good,Street,Medium
+49,Night,Wednesday,Cloudy,Poor,Street,Low
+136,Morning,Monday,Rainy,Good,Highway,High
+40,Morning,Monday,Sunny,Good,Street,Low
+74,Evening,Monday,Sunny,Poor,Street,Medium
+23,Evening,Wednesday,Sunny,Average,Highway,Low
+112,Afternoon,Wednesday,Sunny,Poor,Street,High
+95,Night,Thursday,Sunny,Poor,Highway,Medium
+94,Night,Saturday,Cloudy,Poor,Main Road,Medium
+23,Evening,Sunday,Rainy,Average,Highway,Medium
+43,Afternoon,Tuesday,Cloudy,Good,Street,Low
+130,Night,Thursday,Sunny,Poor,Highway,High
+145,Evening,Tuesday,Sunny,Poor,Street,High
+130,Morning,Sunday,Sunny,Average,Main Road,High
+62,Night,Saturday,Sunny,Poor,Highway,Medium
+65,Afternoon,Wednesday,Rainy,Good,Main Road,Medium
+131,Afternoon,Saturday,Sunny,Average,Street,High
+109,Afternoon,Wednesday,Rainy,Good,Street,Medium
+5,Morning,Sunday,Sunny,Good,Main Road,Low
+135,Night,Saturday,Rainy,Average,Highway,High
+96,Night,Thursday,Cloudy,Poor,Highway,Medium
+117,Morning,Friday,Sunny,Good,Street,High
+60,Night,Thursday,Rainy,Good,Main Road,Medium
+121,Morning,Tuesday,Cloudy,Good,Main Road,High
+138,Morning,Thursday,Sunny,Good,Highway,High
+62,Morning,Sunday,Sunny,Average,Highway,Medium
+48,Afternoon,Monday,Sunny,Average,Highway,Low
+65,Night,Tuesday,Rainy,Good,Main Road,Medium
+51,Morning,Saturday,Rainy,Poor,Highway,Medium
+84,Night,Tuesday,Cloudy,Good,Highway,Medium
+122,Afternoon,Friday,Rainy,Poor,Street,High
+24,Morning,Wednesday,Rainy,Good,Highway,Low
+150,Evening,Saturday,Sunny,Poor,Highway,High
+51,Afternoon,Tuesday,Sunny,Good,Main Road,Low
+53,Evening,Saturday,Sunny,Poor,Main Road,Medium
+18,Night,Saturday,Sunny,Good,Street,Low
+147,Night,Saturday,Sunny,Good,Highway,High
+5,Afternoon,Wednesday,Sunny,Poor,Street,Low
+121,Night,Sunday,Sunny,Average,Main Road,High
+58,Evening,Thursday,Cloudy,Poor,Street,Medium
+122,Morning,Saturday,Cloudy,Average,Main Road,High
+7,Morning,Monday,Cloudy,Good,Street,Low
+148,Morning,Sunday,Cloudy,Poor,Street,High
+16,Afternoon,Friday,Sunny,Poor,Highway,Low
+78,Night,Wednesday,Cloudy,Poor,Street,Medium
+20,Evening,Tuesday,Sunny,Average,Highway,Low
+106,Night,Wednesday,Cloudy,Average,Highway,Medium
+121,Night,Tuesday,Rainy,Good,Highway,High
+12,Night,Wednesday,Cloudy,Average,Highway,Low
+126,Morning,Tuesday,Cloudy,Average,Street,High
+96,Evening,Saturday,Sunny,Good,Main Road,Medium
+94,Evening,Thursday,Cloudy,Poor,Main Road,High
+140,Night,Tuesday,Rainy,Poor,Main Road,High
+64,Morning,Tuesday,Sunny,Good,Street,Medium
+32,Morning,Monday,Sunny,Poor,Highway,Medium
+105,Evening,Tuesday,Cloudy,Average,Main Road,High
+45,Morning,Monday,Sunny,Good,Street,Medium
+149,Morning,Friday,Sunny,Good,Highway,High
+145,Morning,Saturday,Sunny,Good,Main Road,High
+50,Afternoon,Monday,Sunny,Poor,Highway,Medium
+39,Night,Thursday,Sunny,Good,Main Road,Low
+138,Evening,Sunday,Sunny,Good,Main Road,High
+86,Evening,Saturday,Rainy,Good,Main Road,Medium
+119,Afternoon,Monday,Cloudy,Poor,Highway,High
+51,Night,Saturday,Rainy,Average,Street,Medium
+14,Evening,Saturday,Sunny,Good,Highway,Low
+60,Morning,Saturday,Sunny,Average,Main Road,Medium
+34,Evening,Friday,Cloudy,Poor,Highway,Medium
+113,Morning,Thursday,Rainy,Poor,Street,High
+9,Afternoon,Wednesday,Cloudy,Poor,Highway,Low
+123,Morning,Wednesday,Rainy,Poor,Street,High
+37,Evening,Monday,Sunny,Average,Street,Low
+122,Evening,Saturday,Cloudy,Good,Highway,High
+69,Evening,Monday,Cloudy,Poor,Main Road,Medium
+150,Afternoon,Friday,Sunny,Poor,Street,High
+15,Afternoon,Friday,Cloudy,Average,Highway,Low
+89,Night,Tuesday,Rainy,Average,Street,Medium
+30,Evening,Friday,Rainy,Poor,Main Road,Medium
+67,Morning,Tuesday,Rainy,Good,Highway,Medium
+90,Afternoon,Thursday,Rainy,Good,Highway,Medium
+63,Evening,Monday,Sunny,Poor,Highway,Medium
+31,Evening,Sunday,Cloudy,Average,Main Road,Low
+102,Afternoon,Thursday,Rainy,Poor,Street,High
+109,Night,Friday,Sunny,Poor,Highway,Medium
+103,Afternoon,Thursday,Cloudy,Average,Street,Medium
+133,Afternoon,Thursday,Cloudy,Poor,Street,High
+59,Morning,Thursday,Sunny,Poor,Main Road,Medium
+10,Morning,Friday,Sunny,Poor,Highway,Low
+99,Night,Sunday,Rainy,Average,Street,Medium
+137,Evening,Saturday,Cloudy,Good,Highway,High
+106,Afternoon,Thursday,Cloudy,Good,Highway,Medium
+7,Night,Tuesday,Sunny,Average,Main Road,Low
+27,Morning,Friday,Cloudy,Good,Highway,Low
+57,Afternoon,Thursday,Rainy,Poor,Highway,Medium
+87,Evening,Sunday,Cloudy,Good,Street,Medium
+149,Morning,Saturday,Sunny,Poor,Main Road,High
+89,Morning,Friday,Sunny,Good,Highway,Medium
+82,Morning,Wednesday,Rainy,Average,Street,Medium
+114,Night,Saturday,Rainy,Good,Main Road,High
+5,Evening,Tuesday,Cloudy,Good,Main Road,Low
+55,Afternoon,Thursday,Cloudy,Good,Street,Low
+8,Night,Sunday,Sunny,Average,Street,Low
+117,Night,Wednesday,Rainy,Good,Street,High
+36,Night,Sunday,Rainy,Average,Street,Low
+38,Morning,Wednesday,Rainy,Poor,Street,Medium
+96,Evening,Friday,Cloudy,Good,Highway,Medium
+99,Night,Wednesday,Rainy,Average,Highway,Medium
+76,Afternoon,Tuesday,Sunny,Average,Main Road,Medium
+43,Evening,Tuesday,Sunny,Good,Highway,Low
+122,Afternoon,Monday,Cloudy,Poor,Highway,High
+7,Evening,Tuesday,Cloudy,Average,Highway,Low
+127,Afternoon,Saturday,Rainy,Good,Street,High
+54,Morning,Wednesday,Cloudy,Poor,Main Road,Medium
+16,Night,Tuesday,Sunny,Average,Main Road,Low
+58,Afternoon,Friday,Rainy,Average,Main Road,Medium
+137,Evening,Sunday,Sunny,Poor,Main Road,High
+61,Night,Sunday,Rainy,Poor,Highway,Medium
+149,Night,Monday,Cloudy,Good,Highway,High
+116,Evening,Sunday,Rainy,Good,Street,High
+51,Afternoon,Wednesday,Rainy,Average,Main Road,Medium
+89,Morning,Monday,Sunny,Poor,Highway,Medium
+146,Morning,Wednesday,Sunny,Poor,Highway,High
+70,Afternoon,Friday,Rainy,Poor,Street,Medium
+79,Night,Monday,Cloudy,Average,Street,Medium
+107,Night,Thursday,Cloudy,Poor,Street,Medium
+42,Night,Saturday,Sunny,Poor,Highway,Low
+54,Night,Saturday,Cloudy,Average,Highway,Medium
+102,Afternoon,Wednesday,Sunny,Good,Street,Medium
+86,Night,Sunday,Cloudy,Good,Main Road,Medium
+34,Evening,Thursday,Rainy,Average,Street,Medium
+83,Night,Monday,Sunny,Poor,Street,Medium
+95,Morning,Thursday,Sunny,Average,Street,Medium
+56,Night,Thursday,Rainy,Good,Street,Medium
+83,Afternoon,Sunday,Sunny,Good,Highway,Medium
+34,Morning,Monday,Cloudy,Average,Main Road,Low
+110,Afternoon,Friday,Cloudy,Average,Street,Medium
+55,Afternoon,Sunday,Sunny,Good,Main Road,Low
+85,Morning,Thursday,Cloudy,Average,Main Road,Medium
+137,Afternoon,Thursday,Sunny,Good,Main Road,High
+33,Afternoon,Friday,Rainy,Average,Street,Low
+136,Night,Thursday,Sunny,Average,Highway,High
+142,Evening,Thursday,Rainy,Average,Street,High
+149,Afternoon,Thursday,Cloudy,Good,Main Road,High
+78,Afternoon,Saturday,Rainy,Average,Main Road,Medium
+21,Afternoon,Sunday,Cloudy,Good,Highway,Low
+88,Night,Tuesday,Sunny,Good,Street,Medium
+73,Evening,Sunday,Cloudy,Average,Main Road,Medium
+38,Morning,Friday,Sunny,Average,Highway,Medium
+10,Night,Thursday,Sunny,Good,Main Road,Low
+57,Night,Sunday,Rainy,Good,Highway,Medium
+130,Evening,Saturday,Rainy,Poor,Highway,High
+47,Evening,Friday,Rainy,Good,Street,Medium
+119,Night,Wednesday,Rainy,Poor,Main Road,High
+115,Morning,Sunday,Cloudy,Poor,Street,High
+84,Night,Wednesday,Cloudy,Poor,Main Road,Medium
+99,Evening,Thursday,Cloudy,Average,Street,High
+122,Morning,Saturday,Sunny,Average,Main Road,High
+148,Evening,Saturday,Cloudy,Good,Street,High
+12,Morning,Sunday,Cloudy,Poor,Highway,Low
+136,Afternoon,Friday,Cloudy,Average,Main Road,High
+108,Evening,Friday,Rainy,Average,Main Road,High
+136,Evening,Saturday,Cloudy,Average,Highway,High
+29,Night,Friday,Sunny,Average,Street,Low
+100,Evening,Saturday,Rainy,Average,Main Road,High
+97,Evening,Sunday,Sunny,Poor,Main Road,High
+65,Afternoon,Tuesday,Cloudy,Poor,Street,Medium
+126,Evening,Saturday,Rainy,Poor,Highway,High
+55,Afternoon,Wednesday,Sunny,Poor,Street,Medium
+25,Afternoon,Friday,Cloudy,Good,Street,Low
+9,Afternoon,Saturday,Sunny,Poor,Street,Low
+96,Afternoon,Saturday,Sunny,Average,Main Road,Medium
+65,Morning,Sunday,Sunny,Poor,Highway,Medium
+26,Night,Friday,Cloudy,Good,Highway,Low
+74,Morning,Tuesday,Cloudy,Average,Street,Medium
+5,Evening,Sunday,Sunny,Poor,Main Road,Low
+137,Morning,Tuesday,Rainy,Poor,Street,High
+16,Morning,Sunday,Rainy,Poor,Main Road,Medium
+94,Evening,Friday,Cloudy,Average,Main Road,Medium
+50,Evening,Monday,Cloudy,Average,Main Road,Medium
+38,Evening,Friday,Cloudy,Good,Main Road,Low
+82,Morning,Friday,Cloudy,Average,Highway,Medium
+49,Morning,Tuesday,Cloudy,Average,Main Road,Medium
+77,Evening,Tuesday,Rainy,Poor,Main Road,Medium
+30,Night,Friday,Cloudy,Average,Street,Low
+51,Night,Friday,Sunny,Poor,Street,Medium
+125,Afternoon,Friday,Sunny,Poor,Highway,High
+60,Evening,Tuesday,Rainy,Average,Street,Medium
+98,Afternoon,Friday,Sunny,Good,Main Road,Medium
+111,Night,Friday,Rainy,Good,Street,Medium
+67,Afternoon,Thursday,Rainy,Average,Highway,Medium
+52,Evening,Monday,Sunny,Good,Street,Medium
+65,Evening,Wednesday,Cloudy,Poor,Street,Medium
+85,Evening,Monday,Sunny,Poor,Highway,Medium
+30,Morning,Thursday,Sunny,Average,Highway,Low
+40,Afternoon,Wednesday,Rainy,Good,Main Road,Low
+5,Night,Sunday,Sunny,Good,Street,Low
+12,Night,Friday,Rainy,Poor,Main Road,Low
+117,Night,Thursday,Cloudy,Average,Street,Medium
+103,Morning,Sunday,Cloudy,Good,Street,High
+51,Morning,Friday,Cloudy,Average,Main Road,Medium
+131,Evening,Tuesday,Sunny,Good,Street,High
+60,Night,Saturday,Rainy,Poor,Street,Medium
+18,Morning,Thursday,Cloudy,Poor,Street,Low
+32,Evening,Tuesday,Rainy,Average,Highway,Medium
+82,Night,Thursday,Rainy,Poor,Main Road,Medium
+134,Afternoon,Thursday,Cloudy,Good,Highway,High
+113,Evening,Tuesday,Cloudy,Poor,Main Road,High
+18,Morning,Wednesday,Rainy,Average,Main Road,Low
+60,Morning,Monday,Cloudy,Average,Street,Medium
+119,Evening,Friday,Rainy,Average,Main Road,High
+11,Evening,Thursday,Rainy,Good,Highway,Low
+7,Morning,Friday,Cloudy,Good,Highway,Low
+115,Afternoon,Saturday,Sunny,Good,Highway,Medium
+111,Night,Tuesday,Cloudy,Good,Main Road,Medium
+22,Afternoon,Friday,Sunny,Good,Highway,Low
+42,Evening,Tuesday,Rainy,Poor,Main Road,Medium
+119,Afternoon,Friday,Rainy,Good,Highway,High
+19,Morning,Monday,Sunny,Good,Highway,Low
+123,Evening,Monday,Rainy,Poor,Main Road,High
+32,Night,Monday,Sunny,Good,Highway,Low
+43,Morning,Monday,Sunny,Average,Street,Medium
+21,Morning,Monday,Rainy,Good,Main Road,Low
+90,Night,Monday,Sunny,Good,Main Road,Medium
+130,Night,Tuesday,Cloudy,Average,Main Road,High
+48,Afternoon,Thursday,Cloudy,Average,Street,Low
+29,Evening,Friday,Rainy,Average,Main Road,Medium
+149,Night,Monday,Rainy,Average,Highway,High
+17,Night,Tuesday,Sunny,Good,Highway,Low
+29,Evening,Tuesday,Sunny,Average,Highway,Low
+72,Night,Tuesday,Sunny,Average,Main Road,Medium
+142,Night,Thursday,Sunny,Poor,Highway,High
+71,Afternoon,Friday,Cloudy,Average,Main Road,Medium
+113,Morning,Thursday,Cloudy,Average,Highway,High
+150,Morning,Wednesday,Rainy,Poor,Street,High
+115,Morning,Sunday,Sunny,Poor,Street,High
+115,Morning,Tuesday,Sunny,Good,Street,High
+38,Night,Wednesday,Rainy,Poor,Street,Low
+115,Evening,Saturday,Sunny,Good,Main Road,High
+12,Evening,Monday,Sunny,Poor,Highway,Low
+117,Afternoon,Sunday,Sunny,Poor,Street,High
+87,Afternoon,Monday,Sunny,Good,Main Road,Medium
+46,Night,Thursday,Sunny,Poor,Street,Low
+105,Evening,Sunday,Rainy,Good,Street,High
+10,Evening,Friday,Sunny,Poor,Main Road,Low
+30,Morning,Wednesday,Rainy,Average,Main Road,Medium
+68,Night,Friday,Sunny,Poor,Highway,Medium
+63,Night,Thursday,Cloudy,Good,Highway,Low
+113,Morning,Monday,Cloudy,Poor,Street,High
+125,Night,Sunday,Cloudy,Good,Street,High
+37,Night,Friday,Cloudy,Good,Highway,Low
+25,Afternoon,Friday,Rainy,Average,Highway,Low
+74,Evening,Monday,Rainy,Average,Main Road,Medium
+116,Night,Sunday,Sunny,Good,Highway,Medium
+8,Afternoon,Wednesday,Cloudy,Poor,Highway,Low
+98,Evening,Monday,Rainy,Good,Street,High
+79,Morning,Friday,Sunny,Good,Highway,Medium
+66,Afternoon,Wednesday,Sunny,Poor,Street,Medium
+98,Afternoon,Wednesday,Rainy,Poor,Highway,Medium
+99,Evening,Monday,Cloudy,Poor,Main Road,High
+59,Morning,Friday,Sunny,Poor,Highway,Medium
+141,Afternoon,Thursday,Cloudy,Good,Highway,High
+135,Night,Friday,Cloudy,Good,Highway,High
+35,Night,Tuesday,Cloudy,Average,Street,Low
+44,Night,Sunday,Sunny,Good,Main Road,Low
+40,Morning,Saturday,Cloudy,Poor,Highway,Medium
+10,Afternoon,Thursday,Sunny,Average,Street,Low
+70,Night,Wednesday,Cloudy,Poor,Main Road,Medium
+79,Morning,Thursday,Sunny,Good,Street,Medium
+8,Night,Sunday,Cloudy,Average,Street,Low
+83,Evening,Wednesday,Rainy,Poor,Main Road,High
+138,Afternoon,Sunday,Cloudy,Average,Highway,High
+122,Afternoon,Wednesday,Cloudy,Average,Street,High
+117,Morning,Thursday,Sunny,Good,Street,High
+98,Morning,Wednesday,Sunny,Poor,Highway,High
+66,Afternoon,Wednesday,Cloudy,Average,Highway,Medium
+83,Night,Tuesday,Rainy,Average,Main Road,Medium
+140,Night,Friday,Rainy,Poor,Main Road,High
+30,Evening,Friday,Sunny,Average,Main Road,Low
+48,Night,Saturday,Rainy,Average,Highway,Medium
+137,Morning,Saturday,Cloudy,Average,Street,High
+74,Morning,Tuesday,Sunny,Poor,Street,Medium
+122,Night,Saturday,Cloudy,Poor,Main Road,High
+72,Morning,Sunday,Sunny,Poor,Highway,Medium
+23,Afternoon,Thursday,Sunny,Poor,Street,Low
+24,Afternoon,Monday,Sunny,Good,Main Road,Low
+117,Night,Sunday,Sunny,Average,Street,High
+144,Afternoon,Monday,Rainy,Poor,Street,High
+51,Afternoon,Monday,Cloudy,Average,Highway,Low
+5,Evening,Tuesday,Cloudy,Average,Highway,Low
+94,Evening,Sunday,Cloudy,Good,Street,Medium
+146,Afternoon,Tuesday,Sunny,Poor,Main Road,High
+68,Night,Wednesday,Rainy,Poor,Highway,Medium
+42,Evening,Monday,Cloudy,Average,Street,Medium
+41,Morning,Thursday,Rainy,Poor,Highway,Medium
+130,Morning,Saturday,Sunny,Average,Highway,High
+143,Morning,Thursday,Cloudy,Average,Highway,High
+104,Night,Saturday,Rainy,Good,Street,Medium
+81,Afternoon,Monday,Sunny,Good,Main Road,Medium
+7,Morning,Monday,Rainy,Good,Main Road,Low
+138,Night,Monday,Cloudy,Average,Main Road,High
+14,Evening,Tuesday,Cloudy,Poor,Highway,Low
+9,Afternoon,Sunday,Sunny,Good,Street,Low
+142,Evening,Saturday,Sunny,Poor,Highway,High
+134,Night,Sunday,Sunny,Good,Main Road,High
+17,Morning,Tuesday,Rainy,Good,Main Road,Low
+134,Morning,Tuesday,Rainy,Average,Street,High
+88,Night,Friday,Rainy,Good,Highway,Medium
+69,Morning,Thursday,Sunny,Good,Main Road,Medium
+67,Afternoon,Thursday,Cloudy,Average,Street,Medium
+105,Night,Wednesday,Cloudy,Poor,Highway,Medium
+77,Evening,Tuesday,Rainy,Good,Highway,Medium
+21,Night,Saturday,Rainy,Average,Main Road,Low
+13,Afternoon,Friday,Cloudy,Good,Main Road,Low
+147,Afternoon,Friday,Cloudy,Average,Highway,High
+42,Night,Sunday,Rainy,Poor,Highway,Medium
+98,Night,Thursday,Rainy,Poor,Main Road,Medium
+99,Morning,Tuesday,Cloudy,Average,Highway,High
+53,Afternoon,Wednesday,Sunny,Average,Main Road,Low
+73,Night,Tuesday,Rainy,Average,Highway,Medium
+66,Night,Sunday,Cloudy,Poor,Main Road,Medium
+82,Afternoon,Monday,Cloudy,Good,Street,Medium
+121,Night,Tuesday,Cloudy,Poor,Main Road,High
+124,Morning,Sunday,Cloudy,Average,Main Road,High
+141,Afternoon,Monday,Sunny,Average,Street,High
+80,Morning,Monday,Cloudy,Poor,Highway,Medium
+39,Morning,Wednesday,Rainy,Average,Street,Medium
+5,Morning,Saturday,Sunny,Poor,Main Road,Low
+44,Morning,Thursday,Cloudy,Average,Highway,Medium
+68,Afternoon,Tuesday,Sunny,Good,Street,Medium
+64,Morning,Monday,Rainy,Good,Highway,Medium
+68,Morning,Tuesday,Cloudy,Average,Highway,Medium
+97,Night,Saturday,Rainy,Poor,Street,High
+76,Afternoon,Thursday,Cloudy,Good,Highway,Medium
+15,Afternoon,Saturday,Cloudy,Poor,Street,Low
+109,Evening,Thursday,Cloudy,Average,Main Road,High
+18,Afternoon,Friday,Cloudy,Poor,Highway,Low
+64,Afternoon,Thursday,Cloudy,Good,Main Road,Low
+34,Evening,Wednesday,Sunny,Poor,Main Road,Medium
+39,Afternoon,Saturday,Cloudy,Poor,Highway,Low
+9,Afternoon,Monday,Cloudy,Average,Street,Low
+87,Afternoon,Friday,Sunny,Average,Highway,Medium
+127,Afternoon,Wednesday,Sunny,Average,Main Road,High
+82,Evening,Tuesday,Sunny,Good,Main Road,Medium
+66,Afternoon,Saturday,Sunny,Good,Street,Medium
+136,Afternoon,Sunday,Sunny,Average,Highway,High
+93,Evening,Sunday,Sunny,Average,Main Road,High
+46,Night,Monday,Cloudy,Good,Main Road,Low
+93,Morning,Thursday,Cloudy,Good,Main Road,Medium
+150,Night,Monday,Rainy,Good,Street,High
+44,Evening,Sunday,Cloudy,Good,Main Road,Medium
+76,Morning,Tuesday,Cloudy,Average,Main Road,Medium
+43,Evening,Friday,Sunny,Good,Highway,Low
+108,Evening,Friday,Sunny,Average,Highway,High
+18,Afternoon,Saturday,Cloudy,Poor,Main Road,Low
+36,Morning,Friday,Rainy,Poor,Main Road,Medium
+129,Afternoon,Saturday,Sunny,Good,Highway,High
+101,Morning,Saturday,Cloudy,Poor,Street,High
+27,Evening,Saturday,Cloudy,Poor,Street,Medium
+67,Evening,Sunday,Rainy,Poor,Street,Medium
+147,Night,Sunday,Rainy,Good,Street,High
+149,Morning,Thursday,Sunny,Good,Street,High
+57,Afternoon,Wednesday,Rainy,Poor,Street,Medium
+108,Night,Saturday,Cloudy,Average,Street,Medium
+108,Night,Saturday,Cloudy,Poor,Street,High
+43,Night,Wednesday,Rainy,Good,Highway,Low
+138,Afternoon,Monday,Rainy,Good,Street,High
+71,Night,Saturday,Rainy,Good,Street,Medium
+139,Afternoon,Thursday,Rainy,Poor,Street,High
+46,Night,Friday,Sunny,Average,Main Road,Low
+19,Afternoon,Friday,Rainy,Good,Highway,Low
+115,Evening,Tuesday,Sunny,Good,Highway,High
+37,Evening,Tuesday,Cloudy,Poor,Highway,Medium
+42,Evening,Friday,Rainy,Average,Street,Medium
+101,Evening,Friday,Sunny,Poor,Street,High
+37,Evening,Sunday,Rainy,Good,Main Road,Medium
+90,Night,Thursday,Cloudy,Average,Highway,Medium
+70,Night,Wednesday,Cloudy,Average,Street,Medium
+14,Night,Tuesday,Cloudy,Good,Highway,Low
+9,Afternoon,Sunday,Rainy,Average,Main Road,Low
+127,Afternoon,Sunday,Rainy,Average,Main Road,High
+78,Afternoon,Wednesday,Sunny,Poor,Main Road,Medium
+101,Afternoon,Sunday,Cloudy,Good,Highway,Medium
+122,Evening,Thursday,Rainy,Good,Street,High
+42,Evening,Friday,Cloudy,Good,Street,Low
+145,Evening,Saturday,Cloudy,Good,Main Road,High
+51,Morning,Wednesday,Sunny,Good,Street,Medium
+113,Night,Friday,Sunny,Average,Main Road,Medium
+19,Afternoon,Friday,Sunny,Poor,Highway,Low
+140,Afternoon,Monday,Sunny,Good,Main Road,High
+9,Evening,Wednesday,Cloudy,Poor,Highway,Low
+51,Afternoon,Sunday,Sunny,Poor,Main Road,Medium
+72,Afternoon,Saturday,Sunny,Average,Street,Medium
+80,Night,Wednesday,Sunny,Good,Street,Medium
+134,Evening,Sunday,Sunny,Average,Main Road,High
+99,Night,Friday,Cloudy,Good,Street,Medium
+119,Morning,Saturday,Sunny,Average,Street,High
+40,Morning,Sunday,Cloudy,Poor,Street,Medium
+30,Morning,Thursday,Rainy,Good,Highway,Low
+47,Evening,Sunday,Cloudy,Poor,Street,Medium
+31,Afternoon,Monday,Cloudy,Poor,Highway,Low
+73,Evening,Friday,Sunny,Average,Main Road,Medium
+15,Evening,Sunday,Rainy,Good,Street,Low
+78,Afternoon,Tuesday,Rainy,Poor,Street,Medium
+108,Night,Tuesday,Rainy,Average,Street,High
+42,Morning,Monday,Rainy,Good,Main Road,Medium
+138,Night,Thursday,Cloudy,Good,Highway,High
+27,Morning,Friday,Rainy,Poor,Highway,Medium
+51,Evening,Wednesday,Cloudy,Good,Street,Medium
+94,Morning,Monday,Cloudy,Poor,Main Road,High
+50,Evening,Thursday,Cloudy,Good,Main Road,Medium
+111,Night,Wednesday,Rainy,Average,Main Road,High
+144,Evening,Tuesday,Sunny,Poor,Main Road,High
+145,Night,Tuesday,Sunny,Poor,Main Road,High
+108,Afternoon,Wednesday,Rainy,Good,Highway,Medium
+115,Afternoon,Monday,Sunny,Good,Highway,Medium
+108,Afternoon,Tuesday,Sunny,Poor,Highway,Medium
+64,Evening,Friday,Cloudy,Good,Street,Medium
+104,Afternoon,Saturday,Cloudy,Average,Main Road,Medium
+72,Morning,Sunday,Rainy,Good,Street,Medium
+137,Night,Wednesday,Rainy,Average,Main Road,High
+124,Night,Wednesday,Sunny,Average,Highway,High
+41,Morning,Tuesday,Cloudy,Average,Street,Medium
+76,Evening,Monday,Rainy,Average,Highway,Medium
+131,Evening,Friday,Rainy,Average,Main Road,High
+110,Night,Monday,Rainy,Good,Main Road,Medium
+96,Afternoon,Thursday,Rainy,Average,Main Road,Medium
+35,Evening,Thursday,Rainy,Good,Highway,Medium
+126,Evening,Saturday,Rainy,Average,Main Road,High
+141,Morning,Tuesday,Sunny,Poor,Highway,High
+55,Morning,Tuesday,Cloudy,Average,Street,Medium
+33,Afternoon,Tuesday,Cloudy,Poor,Main Road,Low
+44,Evening,Saturday,Rainy,Average,Main Road,Medium
+45,Evening,Thursday,Cloudy,Average,Main Road,Medium
+15,Morning,Monday,Cloudy,Average,Street,Low
+5,Evening,Saturday,Cloudy,Poor,Main Road,Low
+50,Night,Saturday,Rainy,Poor,Highway,Medium
+105,Morning,Monday,Rainy,Average,Highway,High
+94,Afternoon,Tuesday,Cloudy,Good,Main Road,Medium
+114,Morning,Friday,Cloudy,Average,Main Road,High
+61,Evening,Monday,Rainy,Poor,Street,Medium
+5,Afternoon,Thursday,Sunny,Average,Street,Low
+67,Morning,Wednesday,Cloudy,Poor,Street,Medium
+59,Night,Wednesday,Sunny,Poor,Main Road,Medium
+119,Night,Sunday,Cloudy,Poor,Street,High
+147,Morning,Sunday,Sunny,Average,Street,High
+57,Night,Saturday,Sunny,Poor,Highway,Medium
+141,Night,Wednesday,Sunny,Poor,Street,High
+61,Night,Friday,Rainy,Average,Highway,Medium
+121,Afternoon,Tuesday,Sunny,Poor,Highway,High
+39,Night,Thursday,Sunny,Average,Street,Low
+67,Night,Sunday,Sunny,Poor,Highway,Medium
+29,Night,Friday,Cloudy,Good,Main Road,Low
+94,Afternoon,Thursday,Sunny,Good,Main Road,Medium
+79,Morning,Thursday,Cloudy,Poor,Street,Medium
+42,Evening,Tuesday,Sunny,Good,Main Road,Low
+134,Night,Saturday,Sunny,Average,Highway,High
+139,Morning,Wednesday,Rainy,Good,Main Road,High
+95,Night,Tuesday,Cloudy,Poor,Street,Medium
+21,Afternoon,Friday,Sunny,Poor,Street,Low
+132,Morning,Saturday,Cloudy,Average,Highway,High
+112,Afternoon,Friday,Cloudy,Poor,Street,High
+29,Night,Saturday,Rainy,Average,Main Road,Low
+92,Night,Sunday,Rainy,Good,Street,Medium
+33,Afternoon,Friday,Rainy,Good,Highway,Low
+67,Evening,Tuesday,Rainy,Average,Street,Medium
+118,Afternoon,Saturday,Rainy,Average,Main Road,High
+53,Night,Saturday,Rainy,Poor,Highway,Medium
+85,Afternoon,Thursday,Rainy,Good,Main Road,Medium
+88,Evening,Thursday,Rainy,Average,Highway,High
+109,Afternoon,Monday,Sunny,Good,Street,Medium
+122,Evening,Friday,Cloudy,Average,Highway,High
+90,Evening,Thursday,Rainy,Good,Highway,Medium
+67,Afternoon,Monday,Rainy,Poor,Street,Medium
+108,Afternoon,Sunday,Cloudy,Good,Main Road,Medium
+53,Morning,Sunday,Sunny,Good,Street,Medium
+75,Night,Thursday,Cloudy,Good,Highway,Medium
+5,Evening,Friday,Cloudy,Good,Street,Low
+145,Morning,Saturday,Rainy,Good,Highway,High
+127,Afternoon,Wednesday,Cloudy,Poor,Street,High
+66,Night,Friday,Cloudy,Average,Street,Medium
+36,Morning,Tuesday,Rainy,Good,Main Road,Medium
+33,Evening,Sunday,Rainy,Poor,Highway,Medium
+53,Morning,Thursday,Rainy,Good,Main Road,Medium
+34,Evening,Thursday,Rainy,Good,Highway,Low
+148,Afternoon,Saturday,Cloudy,Average,Street,High
+23,Night,Tuesday,Cloudy,Good,Highway,Low
+22,Night,Saturday,Sunny,Poor,Main Road,Low
+5,Night,Tuesday,Sunny,Poor,Main Road,Low
+82,Afternoon,Wednesday,Cloudy,Average,Main Road,Medium
+119,Evening,Sunday,Sunny,Good,Highway,High
+117,Afternoon,Thursday,Cloudy,Poor,Main Road,High
+118,Night,Thursday,Sunny,Good,Main Road,Medium
+67,Afternoon,Wednesday,Rainy,Good,Main Road,Medium
+136,Afternoon,Monday,Sunny,Good,Street,High
+133,Afternoon,Sunday,Rainy,Average,Street,High
+12,Evening,Saturday,Rainy,Good,Highway,Low
+59,Morning,Wednesday,Rainy,Poor,Highway,Medium
+107,Morning,Saturday,Rainy,Good,Main Road,High
+135,Afternoon,Friday,Sunny,Poor,Street,High
+36,Morning,Thursday,Cloudy,Good,Main Road,Low
+14,Morning,Saturday,Rainy,Poor,Main Road,Low
+114,Afternoon,Tuesday,Sunny,Poor,Street,High
+128,Afternoon,Saturday,Rainy,Good,Street,High
+91,Night,Friday,Sunny,Good,Street,Medium
+59,Morning,Sunday,Sunny,Poor,Highway,Medium
+36,Evening,Thursday,Sunny,Average,Highway,Low
+139,Afternoon,Wednesday,Cloudy,Good,Main Road,High
+97,Night,Friday,Sunny,Average,Highway,Medium
+12,Evening,Thursday,Sunny,Good,Street,Low
